@@ -7,7 +7,7 @@
       "type": "Equity",
       "target_zone": "Re-entry $330-340 USD",
       "allocation_target": "1200 CHF",
-      "status": "MAJ 30/11 (intraday) : GOOGL S'ENVOLE ~+6.3% à ~$291 (de $274.96 vendredi) sur le CATALYSEUR GEMINI (note Jefferies, Gemini « Neon »/3.5 Pro en front de l'IA), pendant que NVDA recule ~-2/-2.5% — ROTATION DE LEADERSHIP IA favorable. Latent revenu à ~-78 CHF (-10.7%), plus gros rebond du book. 2.7 parts (allégée), PRU $325.78. ACTION (reco 30/11) : NE PAS chasser le spike intraday de +6%. Relever la ré-entrée étagée PAR LIMITE : Tranche 1 limite BUY +1 part zone ~$278-282 (gap-fill du breakout, ~190 CHF cash USD) sur consolidation ; Tranche 2 +1 part <$268 comme enchère de repli profond. L'ancienne zone $260-264 est désormais irréaliste sans forte rechute. PAR LIMITE uniquement. Cours intraday (US ouvert) — à confirmer sur capture Swissquote."
+      "status": "MAJ 01/12 (intraday) : GOOGL CASSE LES $300 (~$300.48 +1.8%) en prolongeant le CATALYSEUR GEMINI ; le rebond IA s'ÉLARGIT (NVDA repart aussi +2.5%, le AI trade se réarme en bloc). Latent amélioré à ~-57 CHF (-7.8%), plus gros contributeur à l'amélioration du book. 2.7 parts (allégée), PRU $325.78. ACTION (reco 01/12) : NE PAS chasser le breakout $300 après ~+12% en 2 séances. Ré-entrée étagée PAR LIMITE : Tranche 1 limite BUY +1 part zone ~$282-286 (gap-fill du breakout, ~190 CHF cash USD) sur consolidation ; Tranche 2 +1 part <$272 comme enchère de repli. PAR LIMITE uniquement. Cours intraday (US ouvert) — à confirmer sur capture Swissquote. Vigilance : audition Jensen Huang (NVDA) à Washington ce jour, un choc semis peut rejaillir sur le sentiment IA."
     },
     {
       "ticker": "MSFT",
@@ -59,7 +59,7 @@
       "type": "Equity",
       "target_zone": "Renfort sous 130 CHF",
       "allocation_target": "~600 CHF au total",
-      "status": "LIGNE COMPLÉTÉE : 5 parts, PRU 132.45. Capture 21/11 (clôture 20/11) : cours 127.76 CHF, -3.54% / -23.45 CHF — a REPLONGÉ sous le PRU avec le repli SIX du krach global (l'estimation web ~134 du 19/11 était fausse). MAIS meilleur comportement RELATIF du book (-3.5% vs GOOGL -18.6%), amortisseur défensif qui fonctionne. Laisser courir ; pas d'ajout > 128, renfort seulement < 125 CHF sur repli, prise de profit partielle > ~138 CHF."
+      "status": "LIGNE COMPLÉTÉE : 5 parts, PRU 132.45. MAJ 01/12 (clôture SIX RÉELLE) : cours 127.32 CHF, +1.26% — REBONDIT, récupère >50% du décrochage de lundi sur l'essai remibrutinib/Rhapsido (résultats mitigés), le risque idiosyncratique s'apaise. Latent ~-25.7 CHF (-3.9%). Amortisseur défensif qui se stabilise, meilleur comportement RELATIF du book. Laisser courir ; pas d'ajout > 128, renfort seulement < 125 CHF sur repli, prise de profit partielle > ~138 CHF."
     },
     {
       "ticker": "RHM",
@@ -67,7 +67,15 @@
       "type": "Equity",
       "target_zone": "À caler sur cours live (entrée sur repli)",
       "allocation_target": "~300-400 CHF",
-      "status": "CANDIDAT watchlist ajouté le 23/11 : défense européenne, décorrélée du couple dollar-fort/tech-US qui domine le book. Budgets EU structurellement porteurs. Candidate #2 hors-tech après SREN. Pas de prix fiable en séance du rebond 23/11 — zone d'entrée à définir sur cours live à la prochaine capture Swissquote. Énergie écartée (pétrole en baisse)."
+      "status": "CANDIDAT watchlist ajouté le 23/11 : défense européenne, décorrélée du couple dollar-fort/tech-US qui domine le book. Budgets EU structurellement porteurs. Candidate #2 hors-tech après SREN. Pas de prix fiable en séance du rebond 23/11 — zone d'entrée à définir sur cours live à la prochaine capture Swissquote."
+    },
+    {
+      "ticker": "ÉNERGIE (ETF/major pétrolier)",
+      "name": "Énergie — candidat diversification hors-tech (à préciser : ETF énergie EU ou major type Shell/TotalEnergies)",
+      "type": "ETF/Equity",
+      "target_zone": "À définir — réévaluer si le pétrole confirme son mouvement",
+      "allocation_target": "~300 CHF",
+      "status": "AJOUTÉ 01/12 : le pétrole a BONDI le 01/12, premier signe de vie du segment matières premières après des semaines de mollesse (qui l'avait fait écarter). Secteur décorrélé du book (tech-US/financières CHF). ACTION : surveiller 2-3 séances ; si le mouvement du pétrole se confirme, définir une zone d'entrée sur un ETF énergie ou un major pétrolier (~300 CHF). Pas d'entrée tant que le rebond n'est pas établi — un seul jour ne fait pas une tendance."
     },
     {
       "ticker": "UBSG / ZURN",
@@ -83,7 +91,7 @@
       "type": "Equity",
       "target_zone": "SREN limite 2 parts ~148-150 CHF (~300 CHF) ; ZURN 1 part = 652 CHF (trop gros vs cible)",
       "allocation_target": "300-400 CHF",
-      "status": "POSITION OUVERTE — diversification hors-tech #1, SEULE ligne verte. Capture 26/11 : 2 parts, PRU 148.50, cours 155.20 CHF, +13.40 CHF (+4.51%). THÈSE VALIDÉE PAR LE PCE : régime taux-hauts verrouillé (hausse Fed 8-9/12 ~90-97%), moteur direct de l'assureur CHF, décorrélé dollar/tech-US. 9M 4.2 Md$, div ~4.2%. RENFORT placé : limite BUY 2 @ 146.00 CHF (ordre 315526408, OUVERT, validité 04/12) — loin sous le marché (155.20). ACTION (reco 26/11) : remonter la limite vers ~150.50-151 pour un remplissage réaliste, ou conserver 146 comme enchère de repli profond. Prise de profit partielle > ~160. Conviction haute."
+      "status": "POSITION OUVERTE — diversification hors-tech #1, SEULE ligne verte. MAJ 01/12 (clôture SIX RÉELLE) : 2 parts, PRU 148.50, cours 155.75 CHF, +14.50 CHF (+4.9%), -0.32% sur la séance (souffle). CATALYSEUR IMMINENT : Swiss Re publie ses OBJECTIFS FINANCIERS 2027 LE 04/12 (calendrier officiel) = événement BINAIRE sur la seule ligne verte. THÈSE : régime taux-hauts verrouillé (hausse Fed 09/12 ~92-99%), moteur direct de l'assureur CHF, décorrélé dollar/tech-US. 9M 4.2 Md$, div ~4.2%. RENFORT placé : limite BUY 2 @ 146.00 CHF (ordre 315526408, OUVERT, validité 04/12 = jour des cibles) — loin sous le marché (155.75). ACTION (reco 01/12) : remonter la limite vers ~151-152 pour un remplissage réaliste sur pullback pré-annonce, OU conserver 146 comme enchère de repli ; NE PAS renforcer à la hausse avant l'événement du 04/12. Prise de profit partielle (1 part) > ~160 si cibles bien reçues. Conviction haute."
     }
   ],
   "devise_de_reference": "CHF",
