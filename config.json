@@ -7,7 +7,7 @@
       "type": "Equity",
       "target_zone": "Re-entry $330-340 USD",
       "allocation_target": "1200 CHF",
-      "status": "MAJ 02/12 (intraday) : GOOGL REFLUE ~-2.4% à ~$292.90 (clôture 01/12 $299.98) sur un nouvel engagement capex de 17 Md$ (data center Géorgie/Columbia County, 2e en un mois) — fade sain du breakout $300, le marché sanctionne l'intensité du capex IA. Latent ~-75 CHF (-10.1%). 2.7 parts (allégée), PRU $325.78. Ex-dividende le 7/12. ACTION (reco 02/12) : le fade VALIDE la consigne 'ne pas chasser' ; armer la ré-entrée PAR LIMITE sans précipiter l'achat en pleine baisse. Tranche 1 limite BUY +1 part zone ~$282-286 (gap-fill, le cours s'en rapproche) ; Tranche 2 +1 part <$272 comme enchère de repli. PAR LIMITE uniquement. Cours intraday (US ouvert) — à confirmer sur capture Swissquote. Vigilance : thème capex IA peut peser plusieurs séances."
+      "status": "MAJ 02/12 CAPTURE RÉELLE : 2.7 parts, PRU $325.78, cours $292.36, G&P -68.37 CHF (-9.25%), poids 28.59%. GOOGL -2.53% sur l'engagement capex 17 Md$ (data center Géorgie, 2e en un mois) — fade du breakout $300. Ex-dividende le 7/12. ORDRE OUVERT : limite BUY de REPLI 1 @ 262.00 USD (ordre 316091644, validité 11/12) placée BIEN SOUS le marché (-10%). ACTION (reco 02/12) : conserver 2.7 ; la limite 262 est une enchère de repli profond — envisager une limite INTERMÉDIAIRE ~$282-286 (gap-fill) si l'on veut ajouter sur consolidation. PAR LIMITE uniquement. Vigilance : thème capex IA peut peser plusieurs séances."
     },
     {
       "ticker": "MSFT",
@@ -49,9 +49,9 @@
       "ticker": "ZGLD",
       "name": "Swisscanto (CH) Precious Metal Fund Gold ETF (ou AUCHAH)",
       "type": "ETF",
-      "target_zone": "Résidu 2 parts, stop dur < 105 CHF, PAS de renfort",
-      "allocation_target": "~256 CHF investis (résidu après allègement)",
-      "status": "ALLÉGÉE 5→2 parts : vente de 3 parts le 25/11 (ordre 315526449 @ ~108.76, net +320.21 CHF, réalisé -64.23 CHF) — stop mental 109 CHF franchi après le PCE chaud, règle 'réduire si cassure < 109' exécutée. MAJ 02/12 (clôture SIX RÉELLE) : 2 parts, PRU 128.148, cours 115.24 CHF (+1.16%), -10.1% / -25.8 CHF — 1er vrai rebond de l'or après 3 mois rouges. Résidu de couverture tactique. DÉFAUT : conserver les 2 parts, SOLDER si cassure < 105 CHF en clôture. PAS de renfort tant que < PRU (128.15) — un rebond d'un jour ne renverse pas la tendance baissière (dollar fort + taux)."
+      "target_zone": "LIGNE FERMÉE — plus d'exposition or",
+      "allocation_target": "0 CHF (sortie totale actée)",
+      "status": "LIGNE OR TOTALEMENT FERMÉE (MAJ 02/12 capture réelle). Les 2 dernières parts VENDUES le 27/11 09:01:23 (ordre 316092258) @ 115.88 CHF (net +225.73, réalisé -30.57 CHF), après l'allègement de 3 parts le 25/11 (@108.76, réalisé -64.23). P&L réalisé AUCHAH cumulé -94.80 CHF. Le régime dollar-fort/taux-hauts n'armait pas l'or comme refuge → sortie disciplinée. PLUS D'EXPOSITION MÉTAUX PRÉCIEUX : le book ne porte plus de couverture or en cas de choc risk-off — à garder en tête. Produit réalloué vers RHM (défense EU) le 02/12. Ré-entrée or seulement si retournement net du couple dollar/taux."
     },
     {
       "ticker": "NOVN",
@@ -65,9 +65,9 @@
       "ticker": "RHM",
       "name": "Rheinmetall AG (défense EU, diversification hors-tech #2)",
       "type": "Equity",
-      "target_zone": "À caler sur cours live (entrée sur repli)",
-      "allocation_target": "~300-400 CHF",
-      "status": "CANDIDAT watchlist ajouté le 23/11 : défense européenne, décorrélée du couple dollar-fort/tech-US qui domine le book. Budgets EU structurellement porteurs. Candidate #2 hors-tech après SREN. Pas de prix fiable en séance du rebond 23/11 — zone d'entrée à définir sur cours live à la prochaine capture Swissquote."
+      "target_zone": "POSITION OUVERTE — 1 part @ 763.50 EUR",
+      "allocation_target": "~710 CHF investis (1 part)",
+      "status": "POSITION OUVERTE (MAJ 02/12 capture réelle) : limite BUY 1 @ 763.50 EUR (ordre 316092737) EXÉCUTÉE le 02/12 09:18:47 (Xetra), financée par conversion USD (-845 USD). PREMIÈRE ligne EUR du book, diversification hors-tech #2 (après SREN). Capture 02/12 : cours 770.70 EUR, G&P +6.58 CHF (+0.94%), valeur 709.46 CHF, poids 30.25% — DÉJÀ VERTE à l'entrée. Thèse : budgets défense EU structurellement porteurs, décorrélée dollar/tech-US. ACTION : conserver, laisser courir, définir stop/objectif de prise de profit sur la prochaine capture. Suivre EUR/CHF (0.9205)."
     },
     {
       "ticker": "ÉNERGIE (ETF/major pétrolier)",
@@ -91,7 +91,7 @@
       "type": "Equity",
       "target_zone": "SREN limite 2 parts ~148-150 CHF (~300 CHF) ; ZURN 1 part = 652 CHF (trop gros vs cible)",
       "allocation_target": "300-400 CHF",
-      "status": "POSITION OUVERTE — diversification hors-tech #1, SEULE ligne verte. MAJ 02/12 (clôture SIX RÉELLE) : 2 parts, PRU 148.50, cours 155.75 CHF, +14.50 CHF (+4.9%), INCHANGÉ (0.00%) sur la séance — les investisseurs se placent avant les cibles 2027. CATALYSEUR IMMINENT (DANS 2 JOURS) : Swiss Re publie ses OBJECTIFS FINANCIERS 2027 LE 04/12 (calendrier officiel) = événement BINAIRE sur la seule ligne verte. THÈSE : régime taux-hauts verrouillé (hausse Fed 09/12 ~92-99%), moteur direct de l'assureur CHF, décorrélé dollar/tech-US. 9M 4.2 Md$, div ~4.2%. RENFORT placé : limite BUY 2 @ 146.00 CHF (ordre 315526408, OUVERT, validité 04/12 = jour des cibles) — loin sous le marché (155.75). ACTION (reco 02/12) : conserver 146 comme enchère de repli profond OU remonter vers ~151-152 pour un pullback pré-annonce ; NE PAS acheter à 155+ juste avant un événement binaire. Prise de profit partielle (1 part) > ~160 si cibles bien reçues ; plan de repli si déception. Conviction haute sur la thèse, prudence sur le timing."
+      "status": "POSITION OUVERTE — diversification hors-tech #1, SEULE ligne verte. MAJ 02/12 (clôture SIX RÉELLE) : 2 parts, PRU 148.50, cours 155.75 CHF, +14.50 CHF (+4.9%), INCHANGÉ (0.00%) sur la séance — les investisseurs se placent avant les cibles 2027. CATALYSEUR IMMINENT (DANS 2 JOURS) : Swiss Re publie ses OBJECTIFS FINANCIERS 2027 LE 04/12 (calendrier officiel) = événement BINAIRE sur la seule ligne verte. THÈSE : régime taux-hauts verrouillé (hausse Fed 09/12 ~92-99%), moteur direct de l'assureur CHF, décorrélé dollar/tech-US. 9M 4.2 Md$, div ~4.2%. RENFORT REMONTÉ (capture 02/12) : la limite BUY 2 @ 146.00 (ancien ordre 315526408) a été REMPLACÉE par limite BUY 2 @ 151.00 CHF (ordre 316092700, OUVERT, validité 11/12) — plus réaliste sur pullback pré-annonce. Marché 155.75. ACTION (reco 02/12) : limite 151 OK ; NE PAS acheter à 155+ juste avant l'événement binaire du 04/12. Prise de profit partielle (1 part) > ~160 si cibles bien reçues ; plan de repli si déception. Conviction haute sur la thèse, prudence sur le timing."
     }
   ],
   "devise_de_reference": "CHF",
