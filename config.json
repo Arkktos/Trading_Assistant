@@ -7,7 +7,7 @@
       "type": "Equity",
       "target_zone": "Re-entry $330-340 USD",
       "allocation_target": "1200 CHF",
-      "status": "MAJ 01/12 (intraday) : GOOGL CASSE LES $300 (~$300.48 +1.8%) en prolongeant le CATALYSEUR GEMINI ; le rebond IA s'ÉLARGIT (NVDA repart aussi +2.5%, le AI trade se réarme en bloc). Latent amélioré à ~-57 CHF (-7.8%), plus gros contributeur à l'amélioration du book. 2.7 parts (allégée), PRU $325.78. ACTION (reco 01/12) : NE PAS chasser le breakout $300 après ~+12% en 2 séances. Ré-entrée étagée PAR LIMITE : Tranche 1 limite BUY +1 part zone ~$282-286 (gap-fill du breakout, ~190 CHF cash USD) sur consolidation ; Tranche 2 +1 part <$272 comme enchère de repli. PAR LIMITE uniquement. Cours intraday (US ouvert) — à confirmer sur capture Swissquote. Vigilance : audition Jensen Huang (NVDA) à Washington ce jour, un choc semis peut rejaillir sur le sentiment IA."
+      "status": "MAJ 02/12 (intraday) : GOOGL REFLUE ~-2.4% à ~$292.90 (clôture 01/12 $299.98) sur un nouvel engagement capex de 17 Md$ (data center Géorgie/Columbia County, 2e en un mois) — fade sain du breakout $300, le marché sanctionne l'intensité du capex IA. Latent ~-75 CHF (-10.1%). 2.7 parts (allégée), PRU $325.78. Ex-dividende le 7/12. ACTION (reco 02/12) : le fade VALIDE la consigne 'ne pas chasser' ; armer la ré-entrée PAR LIMITE sans précipiter l'achat en pleine baisse. Tranche 1 limite BUY +1 part zone ~$282-286 (gap-fill, le cours s'en rapproche) ; Tranche 2 +1 part <$272 comme enchère de repli. PAR LIMITE uniquement. Cours intraday (US ouvert) — à confirmer sur capture Swissquote. Vigilance : thème capex IA peut peser plusieurs séances."
     },
     {
       "ticker": "MSFT",
@@ -51,7 +51,7 @@
       "type": "ETF",
       "target_zone": "Résidu 2 parts, stop dur < 105 CHF, PAS de renfort",
       "allocation_target": "~256 CHF investis (résidu après allègement)",
-      "status": "ALLÉGÉE 5→2 parts : vente de 3 parts le 25/11 (ordre 315526449 @ ~108.76, net +320.21 CHF, réalisé -64.23 CHF) — stop mental 109 CHF franchi après le PCE chaud, règle 'réduire si cassure < 109' exécutée. Capture 26/11 : 2 parts, PRU 128.148, cours 112.98 CHF, -11.84% / -30.34 CHF. Résidu de couverture tactique : l'or ne s'arme pas (risk-off causé par les taux). DÉFAUT : conserver les 2 parts, SOLDER si cassure < 105 CHF en clôture. PAS de renfort sous le PRU."
+      "status": "ALLÉGÉE 5→2 parts : vente de 3 parts le 25/11 (ordre 315526449 @ ~108.76, net +320.21 CHF, réalisé -64.23 CHF) — stop mental 109 CHF franchi après le PCE chaud, règle 'réduire si cassure < 109' exécutée. MAJ 02/12 (clôture SIX RÉELLE) : 2 parts, PRU 128.148, cours 115.24 CHF (+1.16%), -10.1% / -25.8 CHF — 1er vrai rebond de l'or après 3 mois rouges. Résidu de couverture tactique. DÉFAUT : conserver les 2 parts, SOLDER si cassure < 105 CHF en clôture. PAS de renfort tant que < PRU (128.15) — un rebond d'un jour ne renverse pas la tendance baissière (dollar fort + taux)."
     },
     {
       "ticker": "NOVN",
@@ -59,7 +59,7 @@
       "type": "Equity",
       "target_zone": "Renfort sous 130 CHF",
       "allocation_target": "~600 CHF au total",
-      "status": "LIGNE COMPLÉTÉE : 5 parts, PRU 132.45. MAJ 01/12 (clôture SIX RÉELLE) : cours 127.32 CHF, +1.26% — REBONDIT, récupère >50% du décrochage de lundi sur l'essai remibrutinib/Rhapsido (résultats mitigés), le risque idiosyncratique s'apaise. Latent ~-25.7 CHF (-3.9%). Amortisseur défensif qui se stabilise, meilleur comportement RELATIF du book. Laisser courir ; pas d'ajout > 128, renfort seulement < 125 CHF sur repli, prise de profit partielle > ~138 CHF."
+      "status": "LIGNE COMPLÉTÉE : 5 parts, PRU 132.45. MAJ 02/12 (clôture SIX RÉELLE) : cours 130.78 CHF, +2.72% — BONDIT, récupère TOUT le décrochage Rhapsido de lundi et davantage, quasi au PRU, risque idiosyncratique digéré. Latent ~-8.4 CHF (-1.3%). Meilleur amortisseur du book. Laisser courir ; pas d'ajout > 128, renfort seulement < 125 CHF sur repli, prise de profit partielle > ~138 CHF."
     },
     {
       "ticker": "RHM",
@@ -91,7 +91,7 @@
       "type": "Equity",
       "target_zone": "SREN limite 2 parts ~148-150 CHF (~300 CHF) ; ZURN 1 part = 652 CHF (trop gros vs cible)",
       "allocation_target": "300-400 CHF",
-      "status": "POSITION OUVERTE — diversification hors-tech #1, SEULE ligne verte. MAJ 01/12 (clôture SIX RÉELLE) : 2 parts, PRU 148.50, cours 155.75 CHF, +14.50 CHF (+4.9%), -0.32% sur la séance (souffle). CATALYSEUR IMMINENT : Swiss Re publie ses OBJECTIFS FINANCIERS 2027 LE 04/12 (calendrier officiel) = événement BINAIRE sur la seule ligne verte. THÈSE : régime taux-hauts verrouillé (hausse Fed 09/12 ~92-99%), moteur direct de l'assureur CHF, décorrélé dollar/tech-US. 9M 4.2 Md$, div ~4.2%. RENFORT placé : limite BUY 2 @ 146.00 CHF (ordre 315526408, OUVERT, validité 04/12 = jour des cibles) — loin sous le marché (155.75). ACTION (reco 01/12) : remonter la limite vers ~151-152 pour un remplissage réaliste sur pullback pré-annonce, OU conserver 146 comme enchère de repli ; NE PAS renforcer à la hausse avant l'événement du 04/12. Prise de profit partielle (1 part) > ~160 si cibles bien reçues. Conviction haute."
+      "status": "POSITION OUVERTE — diversification hors-tech #1, SEULE ligne verte. MAJ 02/12 (clôture SIX RÉELLE) : 2 parts, PRU 148.50, cours 155.75 CHF, +14.50 CHF (+4.9%), INCHANGÉ (0.00%) sur la séance — les investisseurs se placent avant les cibles 2027. CATALYSEUR IMMINENT (DANS 2 JOURS) : Swiss Re publie ses OBJECTIFS FINANCIERS 2027 LE 04/12 (calendrier officiel) = événement BINAIRE sur la seule ligne verte. THÈSE : régime taux-hauts verrouillé (hausse Fed 09/12 ~92-99%), moteur direct de l'assureur CHF, décorrélé dollar/tech-US. 9M 4.2 Md$, div ~4.2%. RENFORT placé : limite BUY 2 @ 146.00 CHF (ordre 315526408, OUVERT, validité 04/12 = jour des cibles) — loin sous le marché (155.75). ACTION (reco 02/12) : conserver 146 comme enchère de repli profond OU remonter vers ~151-152 pour un pullback pré-annonce ; NE PAS acheter à 155+ juste avant un événement binaire. Prise de profit partielle (1 part) > ~160 si cibles bien reçues ; plan de repli si déception. Conviction haute sur la thèse, prudence sur le timing."
     }
   ],
   "devise_de_reference": "CHF",
