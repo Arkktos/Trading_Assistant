@@ -1,98 +1,104 @@
 {
-  "profil_de_risque": "agressif",
+  "profil_de_risque": "long terme / faible fréquence de suivi (viré du profil agressif le 07/12/2026)",
   "watchlist": [
     {
       "ticker": "GOOGL",
       "name": "Alphabet Inc.",
       "type": "Equity",
-      "target_zone": "Re-entry $330-340 USD",
-      "allocation_target": "1200 CHF",
-      "status": "MAJ 04/12 CAPTURE RÉELLE : 2.7 parts, PRU $325.78, cours $284.30 (-2.52%), G&P -84.90 CHF (-11.49%), val 653.93, poids 27.88%. GOOGL DANS LA ZONE D'ENTRÉE $282-286 repérée. EX-DIVIDENDE lundi 7/12 (gap technique attendu). ORDRES : la limite BUY repli 262 (316091644) a été ANNULÉE par l'utilisateur (0 ordre ouvert). ACTION (profil agressif) : si ré-entrée voulue, re-placer une LIMITE ~$283 pour 1 part (~240 CHF cash USD) — OU attendre la Fed (carnet vidé = préférence liquidité). Par limite uniquement. Conserver 2.7. --- MAJ 02/12 CAPTURE RÉELLE : 2.7 parts, PRU $325.78, cours $292.36, G&P -68.37 CHF (-9.25%), poids 28.59%. GOOGL -2.53% sur l'engagement capex 17 Md$ (data center Géorgie, 2e en un mois) — fade du breakout $300. Ex-dividende le 7/12. ORDRE OUVERT : limite BUY de REPLI 1 @ 262.00 USD (ordre 316091644, validité 11/12) placée BIEN SOUS le marché (-10%). ACTION (reco 02/12) : conserver 2.7 ; la limite 262 est une enchère de repli profond — envisager une limite INTERMÉDIAIRE ~$282-286 (gap-fill) si l'on veut ajouter sur consolidation. PAR LIMITE uniquement. Vigilance : thème capex IA peut peser plusieurs séances."
-    },
-    {
-      "ticker": "MSFT",
-      "name": "Microsoft Corp.",
-      "type": "Equity",
-      "target_zone": "Re-entry $470-480 USD",
-      "allocation_target": "1000 CHF",
-      "status": "Vendu 07/08 à $501 (+30.9%). Surveiller pullback post-ATH."
-    },
-    {
-      "ticker": "CRWD",
-      "name": "CrowdStrike",
-      "type": "Equity",
-      "target_zone": "Technical Pullback $170-175",
-      "allocation_target": "410 CHF"
-    },
-    {
-      "ticker": "PANW",
-      "name": "Palo Alto Networks",
-      "type": "Equity",
-      "target_zone": "Technical Pullback $310-315",
-      "allocation_target": "410 CHF",
-      "status": "MAJ 04/12 : SECTEUR CYBERSÉCURITÉ RÉVEILLÉ — PANW +14.17% le 03/12 sur une alerte chiffrement de la NSA (bond sectoriel, CRWD entraînée). ATTENTION : +14% n'est PAS un point d'entrée. ACTION : surveiller un pullback (PANW ~$310-315, CRWD ~$170-175) avant toute limite. Décorrélation partielle vs book (tech-US large), mais cher post-spike."
-    },
-    {
-      "ticker": "BTC",
-      "name": "Bitcoin",
-      "type": "Crypto",
-      "target_zone": "DCA Weekly",
-      "allocation_target": "1300 CHF"
-    },
-    {
-      "ticker": "SOL",
-      "name": "Solana",
-      "type": "Crypto",
-      "target_zone": "Support Zone $65-70",
-      "allocation_target": "300 CHF"
-    },
-    {
-      "ticker": "ZGLD",
-      "name": "Swisscanto (CH) Precious Metal Fund Gold ETF (ou AUCHAH)",
-      "type": "ETF",
-      "target_zone": "LIGNE FERMÉE — plus d'exposition or",
-      "allocation_target": "0 CHF (sortie totale actée)",
-      "status": "LIGNE OR TOTALEMENT FERMÉE (MAJ 02/12 capture réelle). Les 2 dernières parts VENDUES le 27/11 09:01:23 (ordre 316092258) @ 115.88 CHF (net +225.73, réalisé -30.57 CHF), après l'allègement de 3 parts le 25/11 (@108.76, réalisé -64.23). P&L réalisé AUCHAH cumulé -94.80 CHF. Le régime dollar-fort/taux-hauts n'armait pas l'or comme refuge → sortie disciplinée. PLUS D'EXPOSITION MÉTAUX PRÉCIEUX : le book ne porte plus de couverture or en cas de choc risk-off — à garder en tête. Produit réalloué vers RHM (défense EU) le 02/12. Ré-entrée or seulement si retournement net du couple dollar/taux."
+      "statut_ligne": "détenue",
+      "target_zone": "Renfort seulement sur repli marqué, à décider au point hebdo (pas d'ordre permanent)",
+      "allocation_target": "~650-900 CHF",
+      "status": "Revu le 07/12/2026 (passage au profil long terme, suivi hebdomadaire jeudi 19h). 2.7 parts, PRU $325.78, en perte latente (~-11%). Conserver sur thèse long terme IA/cloud/Gemini. Plus de limites de ré-entrée tactiques ni d'enchères de repli. Seuil de revue : clôture hebdo sous ~$260 → réexaminer la thèse."
     },
     {
       "ticker": "NOVN",
       "name": "Novartis AG (santé/pharma CHF)",
       "type": "Equity",
-      "target_zone": "Renfort sous 130 CHF",
-      "allocation_target": "~600 CHF au total",
-      "status": "LIGNE COMPLÉTÉE : 5 parts, PRU 132.45. MAJ 04/12 (clôture SIX RÉELLE) : cours 133.30 CHF, +1.94% — REPASSE AU-DESSUS DU PRU, latent est. ~+4.25 CHF (+0.6%). Meilleur amortisseur du book, risque Rhapsido digéré. Conserver ; pas d'ajout > 128, renfort < 125, prise de profit partielle > ~138 CHF. --- MAJ 02/12 (clôture SIX RÉELLE) : cours 130.78 CHF, +2.72% — BONDIT, récupère TOUT le décrochage Rhapsido de lundi et davantage, quasi au PRU, risque idiosyncratique digéré. Latent ~-8.4 CHF (-1.3%). Meilleur amortisseur du book. Laisser courir ; pas d'ajout > 128, renfort seulement < 125 CHF sur repli, prise de profit partielle > ~138 CHF."
+      "statut_ligne": "détenue",
+      "target_zone": "Renfort < 125 CHF ; prise de profit partielle > ~138 CHF",
+      "allocation_target": "~650 CHF (5 parts, ligne complète)",
+      "status": "Revu le 07/12/2026 (passage au profil long terme, suivi hebdomadaire jeudi 19h). 5 parts, PRU 132.45, autour du PRU. Ligne défensive cœur de portefeuille, à conserver. Recoupe le thème du produit CURETQ (Pharma Opportunity) : ne pas renforcer la pharma sans regarder l'exposition cumulée."
     },
     {
       "ticker": "RHM",
-      "name": "Rheinmetall AG (défense EU, diversification hors-tech #2)",
+      "name": "Rheinmetall AG (défense EU)",
       "type": "Equity",
-      "target_zone": "POSITION OUVERTE — 1 part @ 763.50 EUR",
-      "allocation_target": "~710 CHF investis (1 part)",
-      "status": "POSITION OUVERTE. MAJ 04/12 CAPTURE RÉELLE : 1 part, PRU 763.50 EUR, cours 799.00 EUR (+4.14%), G&P +34.37 CHF (+4.89%), valeur 737.25 CHF, poids 31.44% (PLUS GROS POIDS DU BOOK). S'envole sur momentum défense EU. ACTION : laisser courir, MONTER UN STOP SUIVEUR ~745-750 EUR (verrouille le gain), objectif prise de profit partielle si poussée ~840-850. Surveiller la concentration (31%) et EUR/CHF (0.9227). --- MAJ 03/12 (clôture Xetra réelle) : cours 765.40 EUR, -0.48%, latent estimé ~+1.70 CHF (~+0.2%), valeur ~705.26 CHF. VIGILANCE NOUVELLE : Google Finance signale une RÉVISION EN BAISSE des prévisions annuelles RHM (retards sur contrats majeurs) — consensus reste toutefois à l'achat (thèse budgets défense EU structurelle). ACTION : conserver mais DÉFINIR UN STOP (~720-730 EUR) et un objectif de prise de profit sur la prochaine capture. Suivre EUR/CHF (0.9213). --- Contexte 02/12 (capture réelle) : limite BUY 1 @ 763.50 EUR (ordre 316092737) EXÉCUTÉE le 02/12 09:18:47, financée par conversion USD (-845 USD). PREMIÈRE ligne EUR du book, diversification hors-tech #2 (après SREN), décorrélée dollar/tech-US."
+      "statut_ligne": "détenue",
+      "target_zone": "Stop large ~720-730 EUR ; prise de profit partielle si poussée ~840-850 EUR",
+      "allocation_target": "1 part (~725 CHF)",
+      "status": "Revu le 07/12/2026 (passage au profil long terme, suivi hebdomadaire jeudi 19h). 1 part, PRU 763.50 EUR, en gain. Thèse budgets défense EU structurelle. Le stop suiveur serré (~745-750) de l'ancien profil est remplacé par un stop large ~720-730 EUR, compatible avec un suivi hebdomadaire. Plus grosse ligne actions (~25%) : surveiller la concentration."
     },
     {
-      "ticker": "ÉNERGIE (ETF/major pétrolier)",
-      "name": "Énergie — candidat diversification hors-tech (à préciser : ETF énergie EU ou major type Shell/TotalEnergies)",
-      "type": "ETF/Equity",
-      "target_zone": "À définir — réévaluer si le pétrole confirme son mouvement",
-      "allocation_target": "~300 CHF",
-      "status": "AJOUTÉ 01/12 : le pétrole a BONDI le 01/12, premier signe de vie du segment matières premières après des semaines de mollesse (qui l'avait fait écarter). Secteur décorrélé du book (tech-US/financières CHF). ACTION : surveiller 2-3 séances ; si le mouvement du pétrole se confirme, définir une zone d'entrée sur un ETF énergie ou un major pétrolier (~300 CHF). Pas d'entrée tant que le rebond n'est pas établi — un seul jour ne fait pas une tendance."
+      "ticker": "SREN",
+      "name": "Swiss Re (assurance CHF)",
+      "type": "Equity",
+      "statut_ligne": "détenue",
+      "target_zone": "Pas de renfort ; stop mental ~136-138 CHF",
+      "allocation_target": "2 parts (~290 CHF)",
+      "status": "Revu le 07/12/2026 (passage au profil long terme, suivi hebdomadaire jeudi 19h). 2 parts, PRU 148.50, sous le PRU depuis les objectifs 2027 décevants du 04/12 (tarification P&C). Conserver sans moyenner ; sortie si clôture hebdo sous ~136-138."
     },
     {
-      "ticker": "UBSG / ZURN",
-      "name": "UBS Group / Zurich Insurance (financières CHF, gagnantes des taux-hauts)",
+      "ticker": "CURETQ / FLEDSQ / STARSQ",
+      "name": "Theme Trading Swissquote : Pharma Opportunity / Visionary Founders / Value Rockstars",
+      "type": "Produits Theme Trading (CHF)",
+      "statut_ligne": "détenues",
+      "target_zone": "Détention long terme",
+      "allocation_target": "~600 CHF au total (~200 CHF chacun)",
+      "status": "Revu le 07/12/2026 (passage au profil long terme, suivi hebdomadaire jeudi 19h). Socle du nouveau profil. Suivi au point hebdo uniquement : performance vs PRU, composition et frais du produit. Pas d'action sur variation de court terme."
+    },
+    {
+      "ticker": "UBSG",
+      "name": "UBS Group (banque CHF)",
       "type": "Equity",
-      "target_zone": "À caler sur cours live (entrée sur repli)",
+      "statut_ligne": "candidat",
+      "target_zone": "Entrée sur repli, zone à fixer au point hebdo",
       "allocation_target": "~300-400 CHF",
-      "status": "CANDIDAT watchlist — DIVERSIFICATION #3 PRIORITAIRE, THÈSE RENFORCÉE 04/12. Le revers SREN du 04/12 porte sur la RÉASSURANCE (tarification P&C), PAS sur le revenu d'intérêts bancaire : la thèse UBSG (NII en régime taux-hauts, 1re hausse sous Warsh dès le 9/12) reste INTACTE et DÉCORRÉLÉE de ce qui a fait plonger Swiss Re. ACTION : définir une petite limite UBSG ~300 CHF sur repli (zone à caler sur cours live). Préféré à ZURN (plus accessible à l'unité). --- CANDIDAT watchlist (ajouté 25/11, THÈSE RENFORCÉE 28/11) : le PCE chaud (core 3.3%) verrouille décembre, et le marché price désormais ~60% pour une 2e hausse Fed d'ici le 27/01 — le régime taux-hauts se DURCIT, favorable aux financières CHF au-delà de l'assurance. UBS (UBSG) ou Zurich (ZURN) : même moteur que SREN (taux, décorrélation USD/tech), candidate de diversification hors-tech #3 PRIORITAIRE. ACTION : définir une zone d'entrée sur cours live et placer une petite limite (~300 CHF). ZURN ~652 CHF/part (trop gros/part vs cible) ; UBSG plus accessible à l'unité, préféré. Zone exacte à caler sur prochaine capture Swissquote."
+      "status": "Revu le 07/12/2026 (passage au profil long terme, suivi hebdomadaire jeudi 19h). Candidat de diversification financières CHF (revenu d'intérêts en régime de taux hauts, distinct de la réassurance SREN). Préféré à ZURN (~650 CHF/part, trop gros vs cible)."
     },
     {
-      "ticker": "ZURN / SREN",
-      "name": "Zurich Insurance / Swiss Re (assurance CH)",
+      "ticker": "MSFT",
+      "name": "Microsoft Corp.",
       "type": "Equity",
-      "target_zone": "SREN limite 2 parts ~148-150 CHF (~300 CHF) ; ZURN 1 part = 652 CHF (trop gros vs cible)",
-      "allocation_target": "300-400 CHF",
-      "status": "POSITION OUVERTE — diversification hors-tech #1. ⚠️ MAJ 04/12 (SIX RÉEL) : L'ÉVÉNEMENT BINAIRE A TRANCHÉ CONTRE. Objectifs 2027 DÉCEVANTS publiés ce matin (EPS $15 -2% ; combined ratio P&C relâché <87% vs <85% sur concurrence tarifaire dommages ; buyback extraordinaire 1 Md$ dès 9/12 ; net 2026 ~4.5 Md$/ROE 9M 22.5% confirmé) → SREN -5.77% à 143.80 CHF, REPASSE SOUS LE PRU (148.50), conforme au précédent déc. 2025 (-6%). CAPTURE RÉELLE : la limite renfort 2 @ 151.00 (316092700) a été ANNULÉE par l'utilisateur (0 ordre ouvert) → PAS exécutée, SREN RESTE 2 PARTS (ligne légère 12.26%), PRU 148.50. ACTION : CONSERVER, NE PAS moyenner sous 143 (dégradation STRUCTURELLE de la tarification réassurance), stop mental ~136-138, pas de nouvelle limite d'achat SREN. Le revers porte sur la RÉASSURANCE, pas le revenu bancaire → bascule la diversification financières CHF vers UBSG (banque). --- MAJ 03/12 (clôture SIX RÉELLE) : 2 parts, PRU 148.50, cours 152.60 CHF, DÉCROCHE -2.02% sur la séance = DÉ-RISQUAGE PRÉ-ÉVÉNEMENT avant les cibles 2027 de DEMAIN. Latent estimé ~+8.20 CHF (+2.8%), coussin réduit mais ligne encore verte. CATALYSEUR IMMINENT (DEMAIN 04/12, communiqué ~07:00 CET, call 10:00 CET) = ÉVÉNEMENT BINAIRE ; rappel précédent déc. 2025 : -6% quand la cible 2026 a déçu ; RBC PT relevé à 128 CHF, attend net au moins stable. ACTION : NE PAS acheter à la hausse avant ; prise de profit partielle (1 part) > ~160 si bien reçu ; limite renfort 151 (ordre 316092700) prête à se remplir sur pullback si déception = bon point d'entrée. --- Contexte antérieur (02/12 capture) : Swiss Re publie ses OBJECTIFS FINANCIERS 2027 LE 04/12 (calendrier officiel) = événement BINAIRE sur la seule ligne verte. THÈSE : régime taux-hauts verrouillé (hausse Fed 09/12 ~92-99%), moteur direct de l'assureur CHF, décorrélé dollar/tech-US. 9M 4.2 Md$, div ~4.2%. RENFORT REMONTÉ (capture 02/12) : la limite BUY 2 @ 146.00 (ancien ordre 315526408) a été REMPLACÉE par limite BUY 2 @ 151.00 CHF (ordre 316092700, OUVERT, validité 11/12) — plus réaliste sur pullback pré-annonce. Marché 155.75. ACTION (reco 02/12) : limite 151 OK ; NE PAS acheter à 155+ juste avant l'événement binaire du 04/12. Prise de profit partielle (1 part) > ~160 si cibles bien reçues ; plan de repli si déception. Conviction haute sur la thèse, prudence sur le timing."
+      "statut_ligne": "candidat",
+      "target_zone": "Re-entry $470-480 USD",
+      "allocation_target": "~1000 CHF",
+      "status": "Revu le 07/12/2026 (passage au profil long terme, suivi hebdomadaire jeudi 19h). Vendue le 07/08 à $501. Candidat long terme si repli dans la zone ; attention au cumul tech-US avec GOOGL."
+    },
+    {
+      "ticker": "CRWD / PANW",
+      "name": "CrowdStrike / Palo Alto Networks (cybersécurité)",
+      "type": "Equity",
+      "statut_ligne": "candidat",
+      "target_zone": "CRWD ~$170-175 ; PANW ~$310-315",
+      "allocation_target": "~400 CHF",
+      "status": "Revu le 07/12/2026 (passage au profil long terme, suivi hebdomadaire jeudi 19h). Thème long terme (sécurité/chiffrement). Pas d'entrée après le bond de début décembre ; attendre la zone."
+    },
+    {
+      "ticker": "ÉNERGIE",
+      "name": "ETF énergie EU ou major pétrolier (Shell / TotalEnergies)",
+      "type": "ETF/Equity",
+      "statut_ligne": "candidat",
+      "target_zone": "À définir si la tendance du pétrole se confirme sur plusieurs semaines",
+      "allocation_target": "~300 CHF",
+      "status": "Revu le 07/12/2026 (passage au profil long terme, suivi hebdomadaire jeudi 19h). Diversification décorrélée du book. Critère de suivi : tendance sur plusieurs semaines, plus un rebond d'une séance."
+    },
+    {
+      "ticker": "BTC",
+      "name": "Bitcoin",
+      "type": "Crypto",
+      "statut_ligne": "candidat",
+      "target_zone": "DCA hebdomadaire",
+      "allocation_target": "~1300 CHF",
+      "status": "Revu le 07/12/2026 (passage au profil long terme, suivi hebdomadaire jeudi 19h). Uniquement en DCA, cohérent avec la faible fréquence de suivi."
+    },
+    {
+      "ticker": "SOL",
+      "name": "Solana",
+      "type": "Crypto",
+      "statut_ligne": "candidat",
+      "target_zone": "Support Zone $65-70",
+      "allocation_target": "~300 CHF",
+      "status": "Revu le 07/12/2026 (passage au profil long terme, suivi hebdomadaire jeudi 19h). Spéculatif ; seulement en zone de support."
     }
   ],
   "devise_de_reference": "CHF",
@@ -105,21 +111,22 @@
       "EMA"
     ],
     "horizons_analyse": [
-      "intraday",
-      "daily",
-      "weekly"
+      "weekly",
+      "monthly"
     ],
     "style_recommandations": {
-      "profil": "agressif",
+      "profil": "long terme / faible fréquence de suivi (changement demandé le 07/12/2026, remplace l'ancien profil agressif)",
       "consignes": [
-        "Recommandations concrètes et actionnables : ticker, sens, zone de prix, taille indicative, déclencheur.",
-        "Éviter le 'tenir / rien faire' par défaut ; viser le redéploiement du cash vers des idées à conviction.",
-        "Classer par conviction ; distinguer actions immédiates vs conditionnelles."
+        "Suivi hebdomadaire, pas quotidien : pas de micro-ajustements de limites ni de réaction à chaque mouvement intraday ; privilégier des convictions tenues sur plusieurs semaines/mois.",
+        "Favoriser les véhicules à horizon défini (produits structurés CHF à échéance/barrière, ETF, lignes actions conservées sur le long terme) plutôt que les allers-retours tactiques.",
+        "'Conserver / laisser courir' est une recommandation légitime ici (contrairement à l'ancien profil agressif) quand aucun changement de thèse structurel n'est survenu — ne pas forcer une action à chaque rapport.",
+        "Quand une action est recommandée, rester concret : instrument, sens, zone de prix ou échéance, taille indicative — mais avec un horizon et un seuil de déclenchement larges, cohérents avec une fréquence de suivi hebdomadaire.",
+        "Classer par conviction ; signaler clairement ce qui nécessite une action avant le prochain point hebdomadaire vs ce qui peut attendre."
       ]
     },
     "scan_multi_secteurs": {
       "actif": true,
-      "consigne": "Scanner au-delà de la tech à chaque rapport ; au moins une idée de diversification concrète quand le marché en offre une.",
+      "consigne": "Scanner au-delà des positions actuelles à chaque rapport ; au moins une idée de diversification concrète quand le marché en offre une.",
       "secteurs_a_balayer": [
         "énergie",
         "santé / pharma / biotech",
