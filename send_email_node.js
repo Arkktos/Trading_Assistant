@@ -24,7 +24,7 @@ async function sendEmail(recipient, htmlFilePath) {
         const mailOptions = {
             from: `Trading Assistant <${user}>`,
             to: recipient,
-            subject: `Daily Trading Report - ${new Date().toISOString().split('T')[0]}`,
+            subject: `Weekly Trading Report - ${new Date().toISOString().split('T')[0]}`,
             html: htmlContent
         };
 
