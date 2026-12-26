@@ -8,7 +8,7 @@
       "statut_ligne": "détenue",
       "target_zone": "Renfort seulement sur repli marqué, à décider au point hebdo (pas d'ordre permanent)",
       "allocation_target": "~650-900 CHF",
-      "status": "Revu le 07/12/2026 (passage au profil long terme, suivi hebdomadaire jeudi 19h). 2.7 parts, PRU $325.78, en perte latente (~-11%). Conserver sur thèse long terme IA/cloud/Gemini. Plus de limites de ré-entrée tactiques ni d'enchères de repli. Seuil de revue : clôture hebdo sous ~$260 → réexaminer la thèse."
+      "status": "Revu le 24/12/2026 : 2.7 parts, PRU $325.78, cours $292.91 (latent ~-7.3%). Après avoir frôlé le seuil de revue ~$260 mi-décembre, GOOGL a rebondi (+5.3% sur la semaine du 24/12) et S'EN ÉLOIGNE nettement. Conserver sur thèse long terme IA/cloud/TPU. Plus de limites de ré-entrée tactiques. Seuil de revue inchangé : clôture hebdo sous ~$260 → réexaminer la thèse."
     },
     {
       "ticker": "NOVN",
@@ -35,7 +35,7 @@
       "statut_ligne": "détenue",
       "target_zone": "Pas de renfort ; stop mental ~136-138 CHF",
       "allocation_target": "2 parts (~290 CHF)",
-      "status": "Revu le 07/12/2026 (passage au profil long terme, suivi hebdomadaire jeudi 19h). 2 parts, PRU 148.50, sous le PRU depuis les objectifs 2027 décevants du 04/12 (tarification P&C). Conserver sans moyenner ; sortie si clôture hebdo sous ~136-138."
+      "status": "Revu le 24/12/2026 : 2 parts, PRU 148.50, cours 151.60 (REPASSE AU-DESSUS DU PRU, +4.4% sur la semaine). Buyback 1 Md$ en soutien ; la vigilance de fond reste la tarification P&C dégradée (objectifs 2027 décevants du 04/12). Conserver sans moyenner ; sortie si clôture hebdo sous ~136-138."
     },
     {
       "ticker": "CURETQ / FLEDSQ / STARSQ",
@@ -80,7 +80,7 @@
       "statut_ligne": "candidat",
       "target_zone": "À définir si la tendance du pétrole se confirme sur plusieurs semaines",
       "allocation_target": "~300 CHF",
-      "status": "Revu le 17/12/2026 : le critère de suivi (tendance pétrole sur plusieurs semaines) commence à s'activer — WTI ~79 USD (+3.6% le 16/12). Pas encore d'entrée (il faut confirmer 2-3 semaines, pas un rebond d'une séance) mais dynamique à surveiller ; si confirmée, ETF énergie EU ou major (Shell/TotalEnergies) ~300 CHF. Diversification décorrélée du book."
+      "status": "Revu le 24/12/2026 : le critère de suivi (tendance pétrole sur plusieurs semaines) MÛRIT — WTI ~81 USD (+5% sur la semaine au 20/12 ; tensions shipping golfe Persique 21/12), 2e-3e semaine consécutive de fermeté après ~79 USD le 16/12. Pas encore pleinement validé mais s'en approche ; si la fermeté se prolonge sur la 1re quinzaine de janvier, entrée ETF énergie EU ou major (Shell/TotalEnergies) ~300 CHF. Diversification décorrélée du book. Pas d'entrée précipitée."
     },
     {
       "ticker": "BTC",
