@@ -8,7 +8,7 @@
       "statut_ligne": "détenue",
       "target_zone": "Renfort seulement sur repli marqué, à décider au point hebdo (pas d'ordre permanent)",
       "allocation_target": "~650-900 CHF",
-      "status": "Revu le 24/12/2026 : 2.7 parts, PRU $325.78, cours $292.91 (latent ~-7.3%). Après avoir frôlé le seuil de revue ~$260 mi-décembre, GOOGL a rebondi (+5.3% sur la semaine du 24/12) et S'EN ÉLOIGNE nettement. Conserver sur thèse long terme IA/cloud/TPU. Plus de limites de ré-entrée tactiques. Seuil de revue inchangé : clôture hebdo sous ~$260 → réexaminer la thèse."
+      "status": "Revu le 31/12/2026 : 2.7 parts, PRU $325.78, cours $278.61 (intraday 31/12 ; clôt. 30/12 $282.05 ; latent ~-11.6%). RECHUTE -4.9% sur la semaine sur BRÈCHE CYBER GEMINI (8-K Item 1.05 du 29/12 : code de 2 modèles Gemini copié depuis env. de test cloud isolé, 0 donnée client) + repli tech large. Reste bien AU-DESSUS du seuil de revue ~$260 et du plus-bas 52s ~$259 ; brèche contenue. Conserver sur thèse long terme IA/cloud/TPU. Seuil de revue inchangé : clôture hebdo sous ~$260 → réexaminer la thèse."
     },
     {
       "ticker": "NOVN",
@@ -24,9 +24,9 @@
       "name": "Rheinmetall AG (défense EU)",
       "type": "Equity",
       "statut_ligne": "détenue",
-      "target_zone": "Stop large ~720-730 EUR ; prise de profit partielle si poussée ~840-850 EUR",
-      "allocation_target": "1 part (~725 CHF)",
-      "status": "Revu le 07/12/2026 (passage au profil long terme, suivi hebdomadaire jeudi 19h). 1 part, PRU 763.50 EUR, en gain. Thèse budgets défense EU structurelle. Le stop suiveur serré (~745-750) de l'ancien profil est remplacé par un stop large ~720-730 EUR, compatible avec un suivi hebdomadaire. Plus grosse ligne actions (~25%) : surveiller la concentration."
+      "target_zone": "ALLÉGER ~1/3 (zone ~840-850 EUR DÉPASSÉE) ; stop large ~720-730 EUR sur le solde",
+      "allocation_target": "1 part (~795 CHF) — viser ~18% du book après allègement partiel",
+      "status": "Revu le 31/12/2026 : 1 part, PRU 763.50 EUR, cours 863.00 EUR (+4.7% sur la semaine, latent ~+13%). DÉPASSE la zone de prise de profit partielle ~840-850 (vs 'qui se rapproche' le 24/12) — DÉCLENCHEUR : envisager d'alléger ~1/3 pour verrouiller le profit et ramener le poids de ~26.5% vers ~18%. Stop large ~720-730 EUR sur le solde conservé (momentum commandes défense intact). Plus grosse ligne, surveiller la concentration."
     },
     {
       "ticker": "SREN",
@@ -35,7 +35,7 @@
       "statut_ligne": "détenue",
       "target_zone": "Pas de renfort ; stop mental ~136-138 CHF",
       "allocation_target": "2 parts (~290 CHF)",
-      "status": "Revu le 24/12/2026 : 2 parts, PRU 148.50, cours 151.60 (REPASSE AU-DESSUS DU PRU, +4.4% sur la semaine). Buyback 1 Md$ en soutien ; la vigilance de fond reste la tarification P&C dégradée (objectifs 2027 décevants du 04/12). Conserver sans moyenner ; sortie si clôture hebdo sous ~136-138."
+      "status": "Revu le 31/12/2026 : 2 parts, PRU 148.50, cours 152.40 (au-dessus du PRU, +0.5% sur la semaine). Buyback 1 Md$ en soutien ; la vigilance de fond reste la tarification P&C dégradée (objectifs 2027 décevants du 04/12). Conserver sans moyenner ; sortie si clôture hebdo sous ~136-138."
     },
     {
       "ticker": "CURETQ / FLEDSQ / STARSQ",
@@ -71,7 +71,7 @@
       "statut_ligne": "candidat",
       "target_zone": "CRWD ~$170-175 ; PANW ~$310-315",
       "allocation_target": "~400 CHF",
-      "status": "Revu le 07/12/2026 (passage au profil long terme, suivi hebdomadaire jeudi 19h). Thème long terme (sécurité/chiffrement). Pas d'entrée après le bond de début décembre ; attendre la zone."
+      "status": "Revu le 31/12/2026 : thème RENFORCÉ par la brèche cyber Gemini (8-K Alphabet du 29/12) — CRWD/PANW ont surperformé (~+1.5%) dans un marché en baisse, la demande sécurité/IA se confirme. Mais NE PAS chasser : entrée seulement en zone cible (CRWD ~$170-175, PANW ~$310-315). Thème long terme (sécurité/chiffrement)."
     },
     {
       "ticker": "ÉNERGIE",
@@ -80,7 +80,7 @@
       "statut_ligne": "candidat",
       "target_zone": "À définir si la tendance du pétrole se confirme sur plusieurs semaines",
       "allocation_target": "~300 CHF",
-      "status": "Revu le 24/12/2026 : le critère de suivi (tendance pétrole sur plusieurs semaines) MÛRIT — WTI ~81 USD (+5% sur la semaine au 20/12 ; tensions shipping golfe Persique 21/12), 2e-3e semaine consécutive de fermeté après ~79 USD le 16/12. Pas encore pleinement validé mais s'en approche ; si la fermeté se prolonge sur la 1re quinzaine de janvier, entrée ETF énergie EU ou major (Shell/TotalEnergies) ~300 CHF. Diversification décorrélée du book. Pas d'entrée précipitée."
+      "status": "Revu le 31/12/2026 : THÈSE EN VEILLE — le critère multi-semaines qui 'mûrissait' le 24/12 (WTI ~81 USD) CASSE : le pétrole retombe (4e séance de baisse, plus bas de 4 mois, pire année en 5 ans) en clôture d'année. PAS D'ENTRÉE énergie ; mise en veille jusqu'à réapparition d'une tendance ferme tenue sur plusieurs semaines. Pas d'ordre permanent."
     },
     {
       "ticker": "BTC",
